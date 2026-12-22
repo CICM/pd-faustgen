@@ -6,7 +6,7 @@
 
 
 #include "faust_tilde_ui.h"
-#include <faust/dsp/llvm-c-dsp.h>
+#include <faust/dsp/llvm-dsp-c.h>
 #include <string.h>
 #include <float.h>
 
