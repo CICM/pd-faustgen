@@ -12,7 +12,7 @@
 #include <sys/stat.h>
 
 #define FAUSTFLOAT t_sample
-#include <faust/dsp/llvm-c-dsp.h>
+#include <faust/dsp/llvm-dsp-c.h>
 
 #include "faust_tilde_ui.h"
 #include "faust_tilde_io.h"
